@@ -1,3 +1,3 @@
-# Simulation_Projects
--Simulations on electrical systems ( converters, motor controll ) 
--Electronic circuits in PLECS, QSPICE, LTSPICE, Matlab, Python
+#Simulation_Projects\
+ -- Simulations on electrical systems (power converters, motor control)\
+ -- Electronic circuits in PLECS, QSPICE, LTSPICE, Matlab, Python
